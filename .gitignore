@@ -1,0 +1,29 @@
+# large data / outputs
+data/
+datasets/
+outputs/
+checkpoints/
+weights/
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+
+# caches
+__pycache__/
+*.pyc
+.cache/
+wandb/
+runs/
+
+# env
+.venv/
+venv/
+env/
+*.egg-info/
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
+

@@ -1,0 +1,24 @@
+# ===============================
+# Global Config (Single Source)
+# ===============================
+
+project: S2L-RealTime
+
+data:
+  raw: data/raw/coco
+  synthetic_train: data/synthetic/v2_train_300k
+  synthetic_qc: data/synthetic/v1_qc_10k
+  splits: data/splits
+
+training:
+  batch_size: 16
+  num_epochs: 50
+  lr: 1e-4
+
+model:
+  locator: unet_vit
+  editor: diffusion_light
+
+eval:
+  drift_metrics: true
+  latency: true
